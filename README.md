@@ -131,6 +131,8 @@ to potential employers. Score well on one of our public tests, and you will get 
 
 - **Codemia** - https://codemia.io/?utm_source=gitcsfundamentals - A platform for practicing system design problems like the way you practice algorithms and data structure on Leetcode.
 
+- **bugfree.ai** - https://bugfree.ai/?utm_source=gitcsfundamentals - An advanced AI-powered platform designed to practice and prepare for system design and behavioral interviews, by combining a vast question library, detailed feedback, and interactive AI-powered mock interviews.
+
 ## Javascript
 
 - :octocat: **amilajack/js-algorithms** - https://github.com/amilajack/js-algorithms - A collection of algorithms written in javascript
