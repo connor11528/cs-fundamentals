@@ -88,6 +88,8 @@
 
 - **https://betalist.com/jobs/collections** - companies and jobs grouped by category like *female led startup* or *decentralize all the things* for blockchain related jobs. 
 
+- **https://aidevboard.com** - Free AI and machine learning job board with 7,600+ jobs from 480+ companies. Also has a free REST API and MCP server for searching jobs programmatically.
+
 - :octocat: **https://github.com/connor11528/sf-companies** - shameless plug here. I've got another repo going with companies located in downtown San Francisco. The data is available as a CSV file and includes company addresses.
 
 ## Services
