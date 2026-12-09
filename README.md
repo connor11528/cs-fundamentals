@@ -75,6 +75,7 @@
 - :octocat: **jwasham/google-interview-university** - https://github.com/jwasham/google-interview-university#final-review - One man's somewhat crazy task to become a google software engineer. 48k+ stars. I believe he ended up working at Amazon. go figure
 
 - **30 second interview questions** - https://github.com/fejes713/30-seconds-of-interviews - A list and website of common interview questions you're bound to encounter during tricky JS interviews.
+- :octocat: **design-gurus/grokking-coding-interview** - https://github.com/design-gurus/grokking-coding-interview - Free guide to 41 coding interview patterns (sliding window, two pointers, top K elements, and more), with how to spot each one in a new problem, worked problems, and cheat sheets.
 
 ## Finding companies to apply to
 
